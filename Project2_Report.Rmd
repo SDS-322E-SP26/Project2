@@ -20,7 +20,6 @@ State the question being addressed and describe the outcome variable to be predi
 
 Load the dataset into R below. In addition, load any packages that you will need using the `library()` function. For example, you will need to load the `tidyverse` and `tidymodels` packages.
 
-
 ```{r}
 ## Add your code for reading in the data here
 
@@ -50,7 +49,6 @@ Use 10-fold cross-validation on the training data to estimate either
 * the root mean squared error (RMSE) if your outcome is continuous; or 
 * the accuracy if your outcome is binary.
 
-
 ```{r}
 ## Add your code here
 
@@ -72,33 +70,30 @@ For this part of the analysis, choose one machine learning approach to build an 
 
 3. Create a workflow that assembles your recipe and your model specification.
 
-4. Use 10-fold cross-validation to estimate either the RMSE (continuous outcome) or the accuracy (binary outcome) for your model in the training data.
+4. Use 10-fold cross-validation to estimate either the RMSE (continuous outcome) or the accuracy (binary outcome) for your model in the training data (this is the **same** training data that you used for the base model).
 
-5. Tune your model using a range of possible tuning parameters to identify the best-predicting model.
+5. Tune your model using a range of possible tuning parameters to identify the best-predicting model. Please be sure to show **all** of your work for this part.
 
 NOTE: Doing the cross-validation and model tuning here may take a *significant* amount of time depending on your choice of tuning parameters and the speed of your computer. You may need to be patient with the process here.
-
 
 ```{r}
 ## Add your code here
 
 ```
 
-Which one of your models (i.e., which combination of tuning parameters and variables) produces the best prediction performance on the training dataset?
+Which one of your models (i.e., which combination of tuning parameters and variables) produces the best prediction performance on the training dataset? 
 
 **Write your answer here.**
 
 
 ## Final Model Fit
 
-Choose the model that performs the best on your training dataset (either the linear/logistic regression or the machine learning model). Make a final assessment of your model using the testing dataset.
-
+Choose the model that performs the best on your training dataset (either the linear/logistic regression or the machine learning model). Make a final assessment of your model using the **testing dataset** created in question 1 of the "Base Prediction Model" part.
 
 ```{r}
 ## Add your code here
 
 ```
-
 
 What are the final performance metrics for your best model?
 
@@ -122,7 +117,7 @@ Suppose you had the ability to improve the fit of the model by collecting data o
 
 ## Discussion
 
-Reflect on the process of conducting this project.
+Reflect on the process of conducting this project. Be sure to respond to **each** of the questions below.
 
 What was challenging?
 
@@ -138,4 +133,4 @@ Was there anything that was unexpected that you found during this analysis? If s
 
 ## Submission to Gradescope
 
-**Make sure to add your group members to the Gradescope submission!**
+**Make sure to select the pages associated with each part and, if applicable, add your group members to the Gradescope submission!**

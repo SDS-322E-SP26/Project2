@@ -13,17 +13,23 @@ Specify the names and EIDs of all group members:
 
 Identify the dataset you plan to work with:
 
+**Your answer goes here.**
+
 
 
 ## Question
 
 Specify the question you plan to ask/answer with this dataset:
 
+**Your answer goes here.**
+
 
 
 ## Outcome Variable
 
-What is the outcome variable in your dataset that you will be predicting? **For the purposes of this project, the outcome should either be continuous or binary**.
+What is the outcome variable in your dataset that you will be predicting? For the purposes of this project, the outcome should either be continuous (a numerical variable that can take on any value in a given range, including fractions/decimals) or binary (i.e., a categorical variable with two possible values). If you choose a binary variable, please avoid variables with extreme class imbalance (where one group has many more observations than the other), as this course has not covered strategies for addressing this issue in prediction modeling.
+
+**Your answer goes here.**
 
 
 
@@ -31,17 +37,14 @@ What is the outcome variable in your dataset that you will be predicting? **For 
 
 Provide a summary plot of the outcome variable. For example, if it is a continuous variable, show a histogram or a boxplot. If it is a binary variable, show a barplot.
 
-
-
 ```{r}
 library(tidyverse)
 
-## Add your code here
+## Add your code (and code comments) here
 
 
 
 ```
-
 
 
 
